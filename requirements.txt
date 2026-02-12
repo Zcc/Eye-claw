@@ -1,0 +1,4 @@
+# Python dependencies for Eye-Claw test scripts
+
+requests>=2.28.0
+python-dotenv>=1.0.0

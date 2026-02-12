@@ -1,0 +1,36 @@
+{
+  "name": "image-processing",
+  "version": "1.0.0",
+  "description": "Eye-Claw Image Processing Service for VLM analysis",
+
+  "vlm": {
+    "local": {
+      "enabled": true,
+      "base_url": "${EYE_CLAW_VLM_URL}",
+      "timeout_seconds": 90,
+      "max_tokens": 2048,
+      "image_quality": 85
+    },
+    "cloud": {
+      "enabled": false,
+      "provider": "openai",
+      "model": "gpt-4-vision-preview"
+    }
+  },
+
+  "context": {
+    "memory_file": "${EYE_CLAW_MEMORY_FILE:-./memory/vision_memory.jsonl}",
+    "max_context_entries": 5
+  },
+
+  "output": {
+    "format": "plugin_json",
+    "text_field": "payloads[0].text"
+  },
+
+  "environment_variables": [
+    "EYE_CLAW_VLM_URL",
+    "EYE_CLAW_VLM_API_KEY",
+    "EYE_CLAW_MEMORY_FILE"
+  ]
+}

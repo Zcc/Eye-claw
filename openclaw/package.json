@@ -1,0 +1,27 @@
+{
+  "name": "@eye-claw/openclaw",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Eye-Claw OpenClaw Integration - Visual Memory & Image Processing",
+  "type": "module",
+  "main": "./index.ts",
+  "scripts": {
+    "build": "openclaw plugin build",
+    "watch": "openclaw plugin watch"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.1.26"
+  },
+  "keywords": [
+    "eye-claw",
+    "vision",
+    "memory",
+    "image-analysis"
+  ],
+  "license": "MIT"
+}

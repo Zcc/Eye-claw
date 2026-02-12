@@ -1,0 +1,56 @@
+{
+  "name": "eye-claw",
+  "version": "1.0.0",
+  "description": "Eye-Claw Visual Assistant Configuration for OpenClaw",
+  "license": "MIT",
+
+  "components": {
+    "vision_engine": {
+      "enabled": true,
+      "storage_path": "${EYE_CLAW_STORAGE_PATH:-./uploads}",
+      "memory_file": "${EYE_CLAW_MEMORY_PATH:-./memory}",
+      "image_quality": "VGA",
+      "auto_archive": true,
+      "vision_poller_interval_ms": 120000
+    },
+    "image_processing": {
+      "enabled": true,
+      "service_path": "${EYE_CLAW_SERVICE_PATH:-./services}",
+      "vlm_url": "${EYE_CLAW_VLM_URL}",
+      "vlm_timeout_seconds": 90,
+      "max_tokens": 2048
+    },
+    "api": {
+      "base_url": "${OPENCLAW_API_URL:-http://localhost:3000}",
+      "timeout_ms": 30000,
+      "max_retries": 3
+    },
+    "ble": {
+      "device_name": "Eye-Claw",
+      "mtu": 512,
+      "reconnect_delay_ms": 5000
+    }
+  },
+
+  "features": [
+    "visual_memory_archive",
+    "real_time_vision_polling",
+    "image_analysis",
+    "memory_search"
+  ],
+
+  "dependencies": {
+    "skills": ["vision"],
+    "apis": ["openai", "gemini"]
+  },
+
+  "environment_variables": [
+    "EYE_CLAW_STORAGE_PATH",
+    "EYE_CLAW_MEMORY_PATH",
+    "EYE_CLAW_SERVICE_PATH",
+    "EYE_CLAW_VLM_URL",
+    "EYE_CLAW_VLM_API_KEY",
+    "OPENCLAW_API_URL",
+    "OPENCLAW_API_KEY"
+  ]
+}

@@ -12,7 +12,7 @@ Traditional AI agents exist in chat windows. Eye-Claw exists in your life. By co
 For the price of a pizza ($20), you can build your own AI glasses.
 It doesn't wait for your questions. It identifies your habits, recognizes your items, and quietly provides useful information before you realize you need it.
 
-![Eye-Claw Hardware](docs/images/hardware.jpg)
+<img src="docs/images/hardware.jpg" alt="Eye-Claw Hardware" width="400"/>
 
 ## Core Features
 
@@ -147,7 +147,7 @@ her/
 - **Mobile Development**: Flutter 3.0+ SDK (>=3.0.0 <4.0.0)
 - **Hardware**: Seeed XIAO ESP32-S3 Sense development board
 
-![ESP32 Board](docs/images/esp32.jpg)
+<img src="docs/images/esp32.jpg" alt="ESP32 Board" width="400"/>
 
 - **Dependencies**:
   - NimBLE-Arduino@^1.4.1
@@ -541,7 +541,7 @@ flutter build ios
    - App should receive photo and show thumbnail
    - Serial logs show transmission progress
 
-   ![App Interface](docs/images/app1.jpg)
+   <img src="docs/images/app1.jpg" alt="App Interface" width="300"/>
 
 5. **Auto-Capture Test**:
    - Set capture interval in app (8-60 seconds)
@@ -554,7 +554,7 @@ flutter build ios
    - Firmware enters deep sleep
    - Short press BOOT button again to wake device
 
-   ![App Interface](docs/images/app3.jpg)
+   <img src="docs/images/app3.jpg" alt="App Interface" width="300"/>
 
 7. **OpenClaw Cloud Test**:
    - Ensure OpenClaw plugin is deployed and running
